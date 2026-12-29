@@ -11,5 +11,11 @@
     "@astrojs/starlight": "^0.42.4",
     "@corsinvest/cv4pve-docs-theme": "github:Corsinvest/cv4pve-docs-theme#semver:^2.0.0",
     "astro": "^7.4.12"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }
